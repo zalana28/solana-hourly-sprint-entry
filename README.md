@@ -1,8 +1,9 @@
 # Cash-Brake Momentum Rotation — Hourly Solana Paper Trading
 
-![competition](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)
-![rank](https://make.fun/badge/zalana28/solana-hourly-sprint-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/solana-hourly-sprint-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b)
+![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/zalana28/solana-hourly-sprint-entry/rank.svg)
+![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/zalana28/solana-hourly-sprint-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b
 
